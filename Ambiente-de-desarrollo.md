@@ -6,6 +6,6 @@ Servidor web: XAMPP es un software libre que nos permite trabajar con los difere
 
 Versión: XAMPP
 
-IDE: Se va a utilizar Notepad++ que es editor de código que funciona en windows y permite trabajar con diferentes lenguajes de programación, ademas es un Open Source y gratuito. 
+IDE: Se va a utilizar VISUAL S CODE que es editor de código que funciona en windows y permite trabajar con diferentes lenguajes de programación, ademas es un Open Source y gratuito. 
 
-Versión: Notepad++
+Versión: VISUAL S CODE 1.20
